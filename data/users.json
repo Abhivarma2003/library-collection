@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "username": "admin",
+    "email": "admin@library.com",
+    "password": "$2a$10$U3x7U6gLs4AcQVf6OKWGy.L.NQjCjxri4yTTBesDZVmhTs9CfYwCW",
+    "role": "admin",
+    "createdAt": "2025-11-19T06:04:50.865Z"
+  },
+  {
+    "id": "1763533623444",
+    "username": "abhi",
+    "email": "kabhishekvarma908@gmail.com",
+    "password": "$2a$10$j7G.KBl5RcrZ4Q8L0nWVFuoq4YtespB3WFE6oB9IV1IuTaeY0b4XC",
+    "role": "user",
+    "createdAt": "2025-11-19T06:27:03.444Z"
+  }
+]

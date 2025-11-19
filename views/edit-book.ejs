@@ -1,0 +1,44 @@
+<%- include('partials/header') %>
+        <div class="header-section">
+            <h1><i class="fas fa-edit"></i> Edit Book</h1>
+            <p>Update the book information</p>
+        </div>
+
+        <div class="form-container">
+            <form action="/edit-book/<%= book.id %>" method="POST" class="book-form">
+                <div class="form-group">
+                    <label for="title"><i class="fas fa-heading"></i> Book Title</label>
+                    <input type="text" id="title" name="title" value="<%= book.title %>" required class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="author"><i class="fas fa-user"></i> Author</label>
+                    <input type="text" id="author" name="author" value="<%= book.author %>" required class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="isbn"><i class="fas fa-barcode"></i> ISBN</label>
+                    <input type="text" id="isbn" name="isbn" value="<%= book.isbn %>" required class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="genre"><i class="fas fa-tag"></i> Genre</label>
+                    <input type="text" id="genre" name="genre" value="<%= book.genre %>" required class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="publishedYear"><i class="fas fa-calendar"></i> Published Year</label>
+                    <input type="number" id="publishedYear" name="publishedYear" value="<%= book.publishedYear %>" required class="form-control" min="1000" max="2024">
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> Update Book
+                    </button>
+                    <a href="/books" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+<%- include('partials/footer') %>

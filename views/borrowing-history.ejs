@@ -1,0 +1,46 @@
+<%- include('partials/header') %>
+        <div class="header-section">
+            <h1><i class="fas fa-history"></i> Borrowing History</h1>
+            <p>View your borrowing records</p>
+        </div>
+
+        <% if (history.length === 0) { %>
+            <div class="empty-state">
+                <i class="fas fa-book-open fa-3x"></i>
+                <h3>No borrowing history</h3>
+                <p>You haven't borrowed any books yet</p>
+                <a href="/books" class="btn btn-primary">
+                    <i class="fas fa-book"></i> Browse Books
+                </a>
+            </div>
+        <% } else { %>
+            <div class="history-table-container">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>Book Title</th>
+                            <th>Borrow Date</th>
+                            <th>Due Date</th>
+                            <th>Return Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% history.forEach(record => { %>
+                            <tr>
+                                <td><%= record.book ? record.book.title : 'Unknown Book' %></td>
+                                <td><%= new Date(record.borrowDate).toLocaleDateString() %></td>
+                                <td><%= new Date(record.dueDate).toLocaleDateString() %></td>
+                                <td><%= record.returnDate ? new Date(record.returnDate).toLocaleDateString() : '-' %></td>
+                                <td>
+                                    <span class="status <%= record.status %>">
+                                        <%= record.status.charAt(0).toUpperCase() + record.status.slice(1) %>
+                                    </span>
+                                </td>
+                            </tr>
+                        <% }) %>
+                    </tbody>
+                </table>
+            </div>
+        <% } %>
+<%- include('partials/footer') %>

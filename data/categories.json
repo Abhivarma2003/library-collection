@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "name": "Fiction",
+    "description": "Imaginative literature"
+  },
+  {
+    "id": "2",
+    "name": "Science Fiction",
+    "description": "Futuristic and scientific themes"
+  },
+  {
+    "id": "3",
+    "name": "Mystery",
+    "description": "Crime and detective stories"
+  },
+  {
+    "id": "4",
+    "name": "Romance",
+    "description": "Love and relationship stories"
+  },
+  {
+    "id": "5",
+    "name": "Biography",
+    "description": "Life stories of real people"
+  }
+]
